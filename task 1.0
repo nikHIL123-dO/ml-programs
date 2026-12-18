@@ -1,44 +1,10 @@
-{
-  "nbformat": 4,
-  "nbformat_minor": 0,
-  "metadata": {
-    "colab": {
-      "provenance": [],
-      "authorship_tag": "ABX9TyOcqGj6Qnn6+TPNag2a1hbk",
-      "include_colab_link": true
-    },
-    "kernelspec": {
-      "name": "python3",
-      "display_name": "Python 3"
-    },
-    "language_info": {
-      "name": "python"
-    }
-  },
-  "cells": [
-    {
-      "cell_type": "markdown",
-      "metadata": {
-        "id": "view-in-github",
-        "colab_type": "text"
-      },
-      "source": [
-        "<a href=\"https://colab.research.google.com/github/nikHIL123-dO/ml-programs/blob/main/task%201.0\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
-      ]
-    },
-    {
-      "cell_type": "code",
-      "source": [
-        "# ============================================================\n",
-        "# Task 1: Marketplace Delivery Performance - May 2026\n",
-        "# On-time delivery rate by courier  (single Google Colab cell)\n",
-        "# ============================================================\n",
+
         "import re\n",
         "import numpy as np\n",
         "import pandas as pd\n",
         "import matplotlib.pyplot as plt\n",
         "\n",
-        "# ---------- 1. Load file (upload in Colab) ----------\n",
+      
         "from google.colab import files\n",
         "uploaded = files.upload()                      # choose the CSV when prompted\n",
         "file_name = next(iter(uploaded))\n",
